@@ -1,0 +1,39 @@
+﻿MANUALCOMPILER7/
+│  
+│
+├──compilacion.exe
+│ 
+│ 
+├── Automation/
+│   ├── compiler.exe       
+│   └── OldCompiler.exe         
+│
+├── Firms/
+│   ├── FirmHere/              
+│   ├── V1/                    
+│   │   ├── firmar_automatico.bat
+│   │   └── make_key.bat
+│   └── V2/                   
+│       └── Firm_v2.bat
+│
+├── IMPORTANT/               
+│   ├── LEEME.txt
+│   ├── LICENSE.txt
+│   └── README.txt
+│
+├── tools/                     
+│   ├── AndroidVersions/
+│   │   └── Android10.jar
+│   ├── NoGuaranteedProgramFiles/
+│   │   └── libwinpthread-1.dll 
+│   ├── winrar-templates
+│   │   ├── templateOLD.zip
+│   │   └── templateNEW.zip
+│   ├── aapt.exe
+│   ├── android.jar
+│   ├── apksigner.jar
+│   ├── dx.jar
+│   └── zipalign.exe
+│
+└── workspace/     
+    └── [Tu_Proyecto]/   

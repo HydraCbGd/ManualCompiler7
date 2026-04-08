@@ -1,0 +1,5 @@
+workspace/*
+*.apk
+*.dex
+*.class
+app_unaligned.apk

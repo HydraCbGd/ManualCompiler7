@@ -1,0 +1,53 @@
+     ==============================================
+     -----GUIA DE CONSTRUCCION - ANDROID NUEVO-----     
+     ==============================================
+
+Sigue estos pasos:
+
+1. Extrae la plantilla "templateNEW", es para android nuevo, contiene Iconos Adaptaivos, Mayor API, etc.
+
+2. Copia "android10.jar", "dex.jar", "compilador.exe" y "libwinpthread-1.dll" en la carpeta de tu proyecto, donde esta el archivo "CopyHere.txt".
+
+3.Ejecuta Compilador.exe
+
+4. se creara"MiApp_Hyda.apk" y los archivos ".dex" y ".class".
+
+5. Mueve el APK a ManualCompiler7\Firms\FirmHere, Una vez que este en FirmHere, ve a la carpeta anterior (Firms) y ve a V1. Ejecuta make_key.bat. Luego, ve a V2, EJecuta Firm_v2.bat 
+
+Nota: requiere tener instalado JDK 8 (Java) en el sistema operativo.
+
+Nota2: Si querés compilar para Android 10, renombrá 'android10.jar' a 'android.jar' antes de COPIARLO a la raíz
+
+     ==================================
+     -----COMO CREAR OTRO PROYECTO-----     
+     ==================================
+
+1. En Tools->winrar-template, Copia el .zip a la carpeta principal. Dale click derecho -> "Extraer Aqui".
+Deberas Modificar el package en los archivos y los nombres de la carpeta dentro de la carpeta "Java" para que coincidan con el package.
+
+Nota: no borren los archivos originales de la carpeta tools, sino que siempre los copien, para que la carpeta tools siempre quede como un "respaldo" limpio.
+
+
+     ==============================================
+     -----GUIA DE CONSTRUCCION - ANDROID VIEJO-----     
+     ==============================================
+
+Sigue estos pasos:
+
+1. Extrae la plantilla "templateOLD", es para android viejo; Su ICONO Debe ser un XML simple o un PNG, NO Contiene las carpetas "anydpi-vN".
+
+2.Copia "android.jar", "dex.jar", "compilador.exe" y "libwinpthread-1.dll" en la carpeta de tu proyecto, donde esta el archivo "CopyHere.txt".
+
+3. Ejecuta "compilador.exe".
+
+4. se creara"MiApp_Hyda.apk" y los archivos ".dex".
+
+5.(si quieres firmarlo (recomendado)) Mueve el APK a ManualCompiler7\Firms\FirmHere, Una vez que este en FirmHere, ve a la carpeta anterior (Firms) y ve a V1. Ejecuta make_key.bat. Luego, EJecuta firmar_automatico.bat. 
+
+
+           =============================
+           -----EDICION DE ARCHIVOS-----
+           =============================
+
+ Para crear una app, debes modificar archivos. Esta modificacion se hace desde el Mismo Explorador, NO Tiene UI   
+ Para que sea Muy ligera la creacion de APKs, hasta los Compilers estan pogramados en el lenguaje mas lijero: C.
